@@ -3,7 +3,7 @@ import AOS from 'aos';
 import 'aos/dist/aos.css';
 
 // Import icons from react-icons
-import { FaHtml5, FaJsSquare, FaReact, FaMobileAlt, FaCss3Alt, FaEthereum, FaNodeJs, FaMicrosoft } from 'react-icons/fa';
+import { FaHtml5, FaJsSquare, FaReact, FaMobileAlt, FaCss3Alt, FaEthereum, FaJava, FaMicrosoft } from 'react-icons/fa';
 
 const skills = [
   { name: 'HTML/CSS', icon: <FaHtml5 size={24} className="text-orange-500" /> },
@@ -13,7 +13,7 @@ const skills = [
   { name: 'Tailwind CSS', icon: <FaCss3Alt size={24} className="text-teal-400" /> },
   { name: 'Solidity (Sol)', icon: <FaEthereum size={24} className="text-purple-500" /> },
   { name: 'C# / .NET', icon: <FaMicrosoft size={24} className="text-blue-700" /> },
-  { name: 'Node.js', icon: <FaNodeJs size={24} className="text-green-600" /> },
+  { name: 'Java', icon: <FaJava size={24} className="text-red-500" /> },
 ];
 
 const Skills = ({ darkMode }) => {
