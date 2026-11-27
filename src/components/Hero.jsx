@@ -6,7 +6,7 @@ const Hero = ({ darkMode }) => {
   const textRef = useRef(null);
 
   useEffect(() => {
-    const text = "Full Stack .NET Engineer";
+    const text = "Senior Full-Stack & Backend Software Engineer";
     let i = 0;
     const typingEffect = setInterval(() => {
       if (i < text.length) {
@@ -32,7 +32,7 @@ const Hero = ({ darkMode }) => {
               <span ref={textRef} className="text-orange-400"></span>
             </h2>
             <p className="text-lg mb-8 max-w-lg">
-              Passionate about building scalable web applications, microservices, and full-stack solutions with .NET, React, and cloud-native technologies.
+             Full-stack and cloud engineer specializing in C#/.NET, Java/Spring Boot, React, and Next.js. I build scalable microservices, integrate AI into real-world products, and mentor developers.
             </p>
             <div className="flex space-x-4 mb-8">
               <a 
